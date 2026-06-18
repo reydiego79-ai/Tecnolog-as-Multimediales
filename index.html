@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Planificación Semestral: Tecnologías Multimediales</title>
+    <style>
+        :root {
+            --bg-color: #0d1117;
+            --container-bg: #161b22;
+            --text-color: #c9d1d9;
+            --text-muted: #8b949e;
+            --border-color: #30363d;
+            
+            /* Colores llamativos para los botones */
+            --btn-marzo: #ff5722;
+            --btn-abril: #00bcd4;
+            --btn-mayo: #9c27b0;
+            --btn-junio: #4caf50;
+            --btn-metodologia: #ffeb3b;
+            --btn-evaluacion: #e91e63;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background-color: var(--container-bg);
+            padding: 30px;
+            border-radius: 6px;
+            border: 1px solid var(--border-color);
+        }
+
+        h1 {
+            font-size: 2rem;
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 10px;
+            color: #58a6ff;
+            text-align: center;
+        }
+
+        .meta-info {
+            background-color: rgba(56, 139, 253, 0.1);
+            border: 1px solid rgba(56, 139, 253, 0.4);
+            padding: 15px;
+            border-radius: 6px;
+            margin-bottom: 25px;
+        }
+
+        .accordion-btn {
+            width: 100%;
+            background-color: #21262d;
+            color: #ffffff;
+            cursor: pointer;
+            padding: 16px;
+            text-align: left;
+            border: 2px solid var(--border-color);
+            outline: none;
+            font-size: 1.15rem;
+            font-weight: bold;
+            transition: 0.3s;
+            margin-top: 15px;
+            border-radius: 6px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        /* Bordes de color vibrante en los botones */
+        .btn-marzo { border-left: 8px solid var(--btn-marzo); }
+        .btn-abril { border-left: 8px solid var(--btn-abril); }
+        .btn-mayo { border-left: 8px solid var(--btn-mayo); }
+        .btn-junio { border-left: 8px solid var(--btn-junio); }
+        .btn-metodologia { border-left: 8px solid var(--btn-metodologia); }
+        .btn-evaluacion { border-left: 8px solid var(--btn-evaluacion); }
+
+        .accordion-btn:hover {
+            background-color: #30363d;
+            transform: scale(1.01);
+        }
+
+        .accordion-btn::after {
+            content: '\25BC';
+            font-size: 0.8rem;
+            color: var(--text-muted);
+            transition: transform 0.3s;
+        }
+
+        .accordion-btn.active::after {
+            transform: rotate(-180deg);
+        }
+
+        .panel {
+            padding: 0 18px;
+            background-color: #0d1117;
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease-out;
+            border-left: 1px solid var(--border-color);
+            border-right: 1px solid var(--border-color);
+            border-bottom: 1px solid var(--border-color);
+            border-bottom-left-radius: 6px;
+            border-bottom-right-radius: 6px;
+        }
+
+        .panel-content { padding: 20px 0; }
+        h3 { color: #58a6ff; margin-top: 0; }
+        ul { padding-left: 20px; }
+        li { margin-bottom: 8px; }
+
+        .biblio-section {
+            background-color: rgba(139, 148, 158, 0.1);
+            border-left: 4px solid #8b949e;
+            padding: 10px 15px;
+            margin-top: 15px;
+            border-radius: 0 4px 4px 0;
+        }
+        .biblio-title { font-weight: bold; color: #f0f6fc; margin-bottom: 5px; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Planificación Semestral: Tecnologías Multimediales</h1>
+    
+    <div class="meta-info">
+        <p><strong>Carrera:</strong> Maestro de Educación Primaria (MEP)</p>
+        <p><strong>Trayecto Formativo:</strong> Lenguajes Diversos</p>
+        <p><strong>Temporalidad:</strong> Semestral (Semestre 1 - Marzo a Junio)</p>
+        <p><strong>Créditos:</strong> 7 créditos</p>
+    </div>
+
+    <button class="accordion-btn btn-marzo">🗓️ MES DE MARZO - Unidad 1</button>
+    <div class="panel">
+        <div class="panel-content">
+            <h3>Unidad 1: Composición, Diseño y Plataformas Educativas para la Inclusión</h3>
+            <p><strong>Contenidos Conceptuales:</strong></p>
+            <ul>
+                <li>Características de las plataformas educativas institucionales.</li>
+                <li>Composición y diseño de contenidos digitales: herramientas e interacción humano-computadora.</li>
+                <li>Fundamentos de la mediación didáctica y el modelo TPACK.</li>
+            </ul>
+            <div class="biblio-section">
+                <div class="biblio-title">📚 Bibliografía Obligatoria:</div>
+                <p>Jácome Cuaran, C. A. (2020)...</p>
+            </div>
+        </div>
+    </div>
+
+    </div>
+
+<script>
+    const acc = document.getElementsByClassName("accordion-btn");
+    for (let i = 0; i < acc.length; i++) {
+        acc[i].addEventListener("click", function() {
+            this.classList.toggle("active");
+            const panel = this.nextElementSibling;
+            if (panel.style.maxHeight) {
+                panel.style.maxHeight = null;
+            } else {
+                panel.style.maxHeight = panel.scrollHeight + "px";
+            }
+        });
+    }
+</script>
+</body>
+</html>
