@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Planificación Semestral - Tecnologías Multimediales</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            color: #24292e;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 30px;
+            background-color: #fafbfc;
+        }
+        .header {
+            border-bottom: 2px solid #e1e4e8;
+            padding-bottom: 15px;
+            margin-bottom: 25px;
+        }
+        h1 { font-size: 2em; color: #0366d6; margin-bottom: 5px; }
+        h2 { font-size: 1.5em; border-bottom: 1px solid #eaecef; padding-bottom: 5px; margin-top: 30px; }
+        h3 { font-size: 1.2em; color: #24292e; }
+        .meta-info { background: #f6f8fa; border: 1px solid #e1e4e8; border-radius: 6px; padding: 15px; font-size: 0.95em; }
+        .month-card { background: #ffffff; border: 1px solid #e1e4e8; border-radius: 6px; padding: 20px; margin-bottom: 20px; }
+        .month-title { font-weight: bold; color: #0366d6; font-size: 1.2em; border-bottom: 1px dashed #e1e4e8; padding-bottom: 5px; }
+        .grid { display: flex; gap: 20px; margin-top: 15px; }
+        .col { flex: 1; }
+        .biblio { background: #f1f8ff; border-left: 4px solid #0366d6; padding: 10px 15px; margin-top: 15px; font-size: 0.9em; }
+        .badge { background: #dbedff; color: #0366d6; padding: 2px 8px; border-radius: 2em; font-size: 0.8em; font-weight: bold; }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <h1>Tecnologías Multimediales</h1>
+        <p><strong>Planificación Semestral Académica (Marzo - Junio)</strong></p>
+        <div class="meta-info">
+            <strong>Carrera:</strong> Maestro de Educación Primaria (MEP) | 
+            <strong>Trayecto:</strong> Lenguajes Diversos | 
+            <strong>Créditos:</strong> 7 | 
+            <strong>Formato:</strong> Curso Teórico-Práctico
+        </div>
+    </div>
+
+    <h2>1. Competencias Específicas</h2>
+    <ul>
+        <li><strong>Evaluación de Pertinencia:</strong> Evalúa la idoneidad de recursos educativos multimodales atendiendo a la inclusión y al Diseño Universal para el Aprendizaje (DUA).</li>
+        <li><strong>Construcción y Aplicación:</strong> Construye actividades didácticas interactuando con formatos multimodales enfocados al aprendizaje colaborativo.</li>
+        <li><strong>Uso Crítico y Responsable:</strong> Integra marcos de competencias (DigComp 2.2), derechos de autor (Creative Commons) y normas APA de manera rigurosa.</li>
+    </ul>
+
+    <h2>2. Cronograma de Unidades por Mes</h2>
+
+    <div class="month-card">
+        <div class="month-title">🗓️ MARZO - Unidad 1: Composición, Diseño y Plataformas Educativas</div>
+        <div class="grid">
+            <div class="col">
+                <span class="badge">Conceptos clave</span>
+                <ul>
+                    <li>Entornos virtuales sincrónicos/asincrónicos.</li>
+                    <li>Interacción humano-computadora y accesibilidad.</li>
+                    <li>Mediación didáctica y Modelo TPACK.</li>
+                </ul>
+            </div>
+            <div class="col">
+                <span class="badge">Prácticas</span>
+                <ul>
+                    <li>Diagnóstico y análisis crítico de EVA institucionales.</li>
+                    <li>Pautas DUA aplicadas al diseño de interfaces.</li>
+                </ul>
+            </div>
+        </div>
+        <div class="biblio">
+            <strong>Bibliografía:</strong> Jácome Cuaran (2020); Cejas León, Navío Gámez & Barroso Osuna (2016).
+        </div>
+    </div>
+
+    <div class="month-card">
+        <div class="month-title">🗓️ ABRIL - Unidad 2: Tipos de Contenidos Multimediales</div>
+        <div class="grid">
+            <div class="col">
+                <span class="badge">Conceptos clave</span>
+                <ul>
+                    <li>Formatos digitales: texto, audio, imagen y video.</li>
+                    <li>Guías estéticas de producción audiovisual.</li>
+                    <li>El valor pedagógico de la imagen escolar.</li>
+                </ul>
+            </div>
+            <div class="col">
+                <span class="badge">Prácticas</span>
+                <ul>
+                    <li>Taller de podcasts, infografías y vídeos interactivos.</li>
+                    <li>Curaduría de recursos inclusivos para la discapacidad.</li>
+                </ul>
+            </div>
+        </div>
+        <div class="biblio">
+            <strong>Bibliografía:</strong> Area, Manuel (Guía de producción); Gamboa & otros (2018); Enseñar con imágenes.
+        </div>
+    </div>
+
+    <div class="month-card">
+        <div class="month-title">🗓️ MAYO - Unidad 3: Ciudadanía Digital y Derechos de Autor</div>
+        <div class="grid">
+            <div class="col">
+                <span class="badge">Conceptos clave</span>
+                <ul>
+                    <li>Ciudadanía digital activa e identidad en la red.</li>
+                    <li>Copyright vs. Licencias Creative Commons.</li>
+                    <li>Marcos de competencias (DigComp 2.2) y Estilo APA.</li>
+                </ul>
+            </div>
+            <div class="col">
+                <span class="badge">Prácticas</span>
+                <ul>
+                    <li>Curaduría avanzada en repositorios de acceso abierto (RIDAA-CFE, SciELO).</li>
+                    <li>Licenciamiento práctico de la producción propia.</li>
+                </ul>
+            </div>
+        </div>
+        <div class="biblio">
+            <strong>Bibliografía:</strong> Marco DigComp 2.2 (2022); Repositorios institucionales recomendados en programa.
+        </div>
+    </div>
+
+    <div class="month-card">
+        <div class="month-title">🗓️ JUNIO - Unidad 4: Entornos Web, IA y Cierre del Curso</div>
+        <div class="grid">
+            <div class="col">
+                <span class="badge">Conceptos clave</span>
+                <ul>
+                    <li>Introducción al desarrollo y maquetación web didáctica.</li>
+                    <li>Uso crítico, ético y responsable de la IA Generativa.</li>
+                    <li>Dialéctica: teorizar la práctica y experimentar la teoría.</li>
+                </ul>
+            </div>
+            <div class="col">
+                <span class="badge">Prácticas</span>
+                <ul>
+                    <li>Creación de un Portfolio Web Didáctico Integrador.</li>
+                    <li>Diseño de actividades asociadas a Robótica/STEAM.</li>
+                    <li>Defensa final del Proyecto Multimedial.</li>
+                </ul>
+            </div>
+        </div>
+        <div class="biblio">
+            <strong>Bibliografía:</strong> Pérez Gómez (2017); Villafañe Pinzón (2019); Portales educativos ANEP.
+        </div>
+    </div>
+
+    <h2>3. Metodología y Evaluación</h2>
+    <h3>Enfoque Metodológico</h3>
+    <p>Curso teórico-práctico basado en el aprendizaje colaborativo, co-creación de materiales interactivos y análisis crítico guiado para evitar el uso meramente instrumental del software.</p>
+    
+    <h3>Dispositivo de Evaluación</h3>
+    <p>Evaluación continua y de carácter formativo. La nota e informe se basarán en entregas procesuales (retroalimentadas cualitativamente con rúbricas socio-cognitivas) y en la defensa de la secuencia didáctica final montada en el entorno web autogestionado por el estudiante.</p>
+
+</body>
+</html>
